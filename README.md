@@ -47,5 +47,5 @@ pip install pandas numpy matplotlib seaborn
 
 ## 👤 Author
 
-Your Name
+Arshbir Singh
 # Car-Sales
